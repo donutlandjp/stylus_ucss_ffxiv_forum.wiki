@@ -1,5 +1,9 @@
 This FFXIV Forum Style Sheet helps you in browsing forum comfortablly. You can install it to your browser Edge, Chrome, Firefox and Opera for Windows (... and perhaps for Mac) with Stylus, a browser add-on/extension.
 # Leading Features
+
+
+
+
 - You can configure width and line height of users' posts as you prefer.
 - Content views do not overflow browser window even when you make its size small.
 
