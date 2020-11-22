@@ -39,8 +39,8 @@ Open configuration panel by following steps below.
     *Opera*
     <img src="https://donutland.jp/github/stylus_ucss_ffxiv_forum/images/addons_opera.png" height="200">
     <div></div>
-# Press gear wheel icon on the right of "FFXI Forum" in the Stylus control menu.
+# Press gear wheel icon on the right of "FFXIV Forum" in the Stylus control menu.
     <div></div>
     !https://donutland.jp/github/stylus_ucss_ffxiv_forum/images/open_config.png!
 
-Now you can see configuration panel of FFXIV Forum user style sheet. 
+Now you can see configuration panel of style sheet. 
