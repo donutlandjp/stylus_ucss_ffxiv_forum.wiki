@@ -18,7 +18,7 @@ h1. How to Install
     <div></div>
 # Press the button *"Install Style"*. (And close installation tab/window.)
 
-It's all done. Visit "forum":https://forum.square-enix.com/ffxiv/ and check its style.
+It's all done. Visit "the FFXIV Forum":https://forum.square-enix.com/ffxiv/ and check its style.
 
 h1. Optional Settings
 
