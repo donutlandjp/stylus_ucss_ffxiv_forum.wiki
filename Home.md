@@ -7,6 +7,8 @@ This FFXIV Forum Style Sheet helps you in browsing forum comfortablly. You can i
 
 # How to Install
 1. Visit your browser's add-on/extension site and install Stylus.
-0. Open FFXIV Forum User Style Sheet for Stylus (https://raw.githubusercontent.com/donutlandjp/stylus_ucss_ffxiv_forum/main/dist/ffxiv_forum_en.user.css) on your browser, then style sheet installation view will be shown automatically.
+    1. test
+    1. test
+1. Open FFXIV Forum User Style Sheet for Stylus (https://raw.githubusercontent.com/donutlandjp/stylus_ucss_ffxiv_forum/main/dist/ffxiv_forum_en.user.css) on your browser, then style sheet installation view will be shown automatically.
 
 # Optional Settings
