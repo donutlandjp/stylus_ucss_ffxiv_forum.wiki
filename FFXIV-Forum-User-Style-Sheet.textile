@@ -7,6 +7,10 @@ h1. Leading Features
 
 <img src="https://donutland.jp/github/stylus_ucss_ffxiv_forum/images/forum.png" width="500">
 
+<pre>
+
+
+</pre>
 h1. How to Install
 
 # Visit your browser's add-ons/extensions site and install Stylus.
