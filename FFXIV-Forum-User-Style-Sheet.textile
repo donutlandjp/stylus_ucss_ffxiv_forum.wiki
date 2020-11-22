@@ -4,13 +4,8 @@ h1. Leading Features
 
 * You can configure width and line height of users' posts as you prefer.
 * Content views do not overflow browser window even when you make its size small.
-
 <img src="https://donutland.jp/github/stylus_ucss_ffxiv_forum/images/forum.png" width="500">
 
-<pre>
-
-
-</pre>
 h1. How to Install
 
 # Visit your browser's add-ons/extensions site and install Stylus.
