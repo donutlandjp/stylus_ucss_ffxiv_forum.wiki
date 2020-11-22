@@ -26,7 +26,7 @@ FFXIV Forum User Style Sheet has several configuration properties.
 
 !https://donutland.jp/github/stylus_ucss_ffxiv_forum/images/props.png!
 
-Following next steps to open configuration panel.
+Follow next steps to open configuration panel.
 
 # Visit "FFXI forum":https://forum.square-enix.com/ffxiv/ .
 # Press *Stylus icon* on the top right of your browser, then the Stylus control menu will be pulled down.
